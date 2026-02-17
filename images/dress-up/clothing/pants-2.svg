@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>Pants/Skirt 2 - replace with your image</title>
+  <rect width="100" height="100" fill="#ffe4ec"/>
+  <path d="M35 20 L65 20 L60 80 L40 80 Z" fill="#ffb6c1" stroke="#ff69b4" stroke-width="2"/>
+  <text x="50" y="52" text-anchor="middle" fill="#8b008b" font-size="10">pants 2</text>
+</svg>

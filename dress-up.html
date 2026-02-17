@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chromatic Anomaly — Dress-up Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-dress-up">
+  <h1 class="site-title">Chromatic Anomaly</h1>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="dress-up.html" class="active">Dress-up Game</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="dress-up-layout">
+    <div class="character-area">
+      <img src="images/dress-up/dressupedited.png" alt="Character" class="base-character" id="base-character">
+      <div class="drop-zones" id="drop-zones">
+        <div class="drop-zone" id="zone-shirt" data-category="shirt" style="left: 41%; top: 26%; width: 40%; height: 17%;"></div>
+        <div class="drop-zone" id="zone-bottom" data-category="bottom" style="left: 43%; top: 49%; width: 40%; height: 17%;"></div>
+        <div class="drop-zone" id="zone-boots" data-category="boots" style="left: 35%; top: 75%; width: 60%; height: 25%;"></div>
+      </div>
+    </div>
+
+    <aside class="clothing-bar">
+      <h3>Outfit</h3>
+
+      <div class="clothing-category">
+        <span class="cat-label">Shirt</span>
+        <div class="clothing-item" draggable="true" data-category="shirt" data-src="images/dress-up/clothing/shirt1.png">
+          <img src="images/dress-up/clothing/shirt1.png" alt="Shirt 1">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="shirt" data-src="images/dress-up/clothing/shirt2.png">
+          <img src="images/dress-up/clothing/shirt2.png" alt="Shirt 2">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="shirt" data-src="images/dress-up/clothing/shirt3.png">
+          <img src="images/dress-up/clothing/shirt3.png" alt="Shirt 3">
+        </div>
+      </div>
+
+      <div class="clothing-category">
+        <span class="cat-label">Skirt / Pants</span>
+        <div class="clothing-item" draggable="true" data-category="bottom" data-src="images/dress-up/clothing/pants1.png">
+          <img src="images/dress-up/clothing/pants1.png" alt="Pants 1">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="bottom" data-src="images/dress-up/clothing/pants-2.svg">
+          <img src="images/dress-up/clothing/pants-2.svg" alt="Pants 2">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="bottom" data-src="images/dress-up/clothing/pants-3.svg">
+          <img src="images/dress-up/clothing/pants-3.svg" alt="Pants 3">
+        </div>
+      </div>
+
+      <div class="clothing-category">
+        <span class="cat-label">Boots</span>
+        <div class="clothing-item" draggable="true" data-category="boots" data-src="images/dress-up/clothing/boots-1.svg">
+          <img src="images/dress-up/clothing/boots-1.svg" alt="Boots 1">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="boots" data-src="images/dress-up/clothing/boots-2.svg">
+          <img src="images/dress-up/clothing/boots-2.svg" alt="Boots 2">
+        </div>
+        <div class="clothing-item" draggable="true" data-category="boots" data-src="images/dress-up/clothing/boots-3.svg">
+          <img src="images/dress-up/clothing/boots-3.svg" alt="Boots 3">
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="js/dress-up.js"></script>
+</body>
+</html>
